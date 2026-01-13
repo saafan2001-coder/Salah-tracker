@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salah Tracker Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-card">
+        <div class="streak-badge">
+            <span class="fire-icon">🔥</span>
+            <span id="streak-count">0</span> Day Streak
+        </div>
+
+        <header>
+            <h1>Salah Tracker</h1>
+            <div class="controls">
+                <input type="date" id="date-picker" onchange="changeDate()">
+                <button id="reset-btn" onclick="resetDay()">Reset</button>
+            </div>
+        </header>
+
+        <section class="prayer-container">
+            <div class="prayer-row"><div class="prayer-info"><span class="name">Fajr</span><span id="fajr-time">--:--</span></div><button class="status-btn" id="btn-fajr" onclick="toggleStatus('fajr')">Pending</button></div>
+            <div class="prayer-row"><div class="prayer-info"><span class="name">Dhuhr</span><span id="dhuhr-time">--:--</span></div><button class="status-btn" id="btn-dhuhr" onclick="toggleStatus('dhuhr')">Pending</button></div>
+            <div class="prayer-row"><div class="prayer-info"><span class="name">Asr</span><span id="asr-time">--:--</span></div><button class="status-btn" id="btn-asr" onclick="toggleStatus('asr')">Pending</button></div>
+            <div class="prayer-row"><div class="prayer-info"><span class="name">Maghrib</span><span id="maghrib-time">--:--</span></div><button class="status-btn" id="btn-maghrib" onclick="toggleStatus('maghrib')">Pending</button></div>
+            <div class="prayer-row"><div class="prayer-info"><span class="name">Isha</span><span id="isha-time">--:--</span></div><button class="status-btn" id="btn-isha" onclick="toggleStatus('isha')">Pending</button></div>
+        </section>
+
+        <footer>
+            <div class="progress-bar-container"><div id="progress-fill"></div></div>
+            <p id="progress-text">0/5 Today</p>
+            <hr>
+            <div class="lifetime-stats">
+                <h3>All-Time Progress</h3>
+                <div class="stat-grid">
+                    <div class="stat-box"><span id="total-prayed">0</span><label>Prayed</label></div>
+                    <div class="stat-box"><span id="lifetime-percent">0%</span><label>Consistency</label></div>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
