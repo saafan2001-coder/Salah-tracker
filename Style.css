@@ -1,0 +1,33 @@
+/* Streak Badge Styling */
+.streak-badge {
+    background: linear-gradient(135deg, #ff9800, #f44336);
+    color: white;
+    padding: 10px;
+    border-radius: 15px;
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+    box-shadow: 0 4px 15px rgba(244, 67, 54, 0.3);
+}
+
+.fire-icon { font-size: 1.3rem; margin-right: 5px; }
+
+/* Keep all other previous styles below this */
+body { background-color: #f4f7f6; font-family: sans-serif; display: flex; justify-content: center; padding: 20px; }
+.app-card { background: white; width: 100%; max-width: 400px; border-radius: 25px; padding: 25px; box-shadow: 0 15px 35px rgba(0,0,0,0.05); }
+.controls { display: flex; justify-content: space-between; margin: 15px 0; gap: 10px; }
+input[type="date"] { padding: 8px; border-radius: 8px; border: 1px solid #ddd; flex-grow: 1; }
+#reset-btn { background: #ffeded; color: #d32f2f; border: none; padding: 8px 12px; border-radius: 8px; cursor: pointer; font-size: 0.8rem; }
+.prayer-row { display: flex; justify-content: space-between; align-items: center; padding: 18px 0; border-bottom: 1px solid #f0f0f0; }
+.prayer-info .name { font-weight: bold; display: block; }
+.status-btn { padding: 10px; border-radius: 12px; border: none; cursor: pointer; font-weight: 600; min-width: 90px; background: #eee; }
+.status-btn.in-time { background: #4caf50; color: white; }
+.status-btn.qadha { background: #ffc107; color: #333; }
+.status-btn.missed { background: #f44336; color: white; }
+.progress-bar-container { background: #eee; height: 10px; border-radius: 5px; margin-top: 20px; overflow: hidden; }
+#progress-fill { background: #4caf50; height: 100%; width: 0%; transition: 0.4s; }
+.stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.stat-box { background: #f9f9f9; padding: 10px; border-radius: 12px; text-align: center; }
+.stat-box span { display: block; font-size: 1.2rem; font-weight: bold; color: #2e7d32; }
+.stat-box label { font-size: 0.7rem; color: #888; }
